@@ -1,0 +1,251 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f6f3;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #2c5530;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+nav button {
+    background-color: #4a7c59;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav button:hover {
+    background-color: #6b9975;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+nav button:active {
+    transform: translateY(0);
+}
+
+/* Content Container */
+#content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+    min-height: 60vh;
+}
+
+/* Home Page Styles */
+h1 {
+    font-size: 3.5rem;
+    color: #2c5530;
+    text-align: center;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    color: #6b6b6b;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.description {
+    font-size: 1.2rem;
+    color: #555;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    line-height: 1.8;
+}
+
+/* Menu Page Styles */
+.menu {
+    background-color: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.menu > div {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c5530;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    border-bottom: 3px solid #4a7c59;
+    padding-bottom: 1rem;
+}
+
+.appetizer, .pasta, .pizza, .main-course, .dessert {
+    margin-bottom: 3rem;
+}
+
+.appetizer ul, .pasta ul, .pizza ul, .main-course ul, .dessert ul {
+    list-style: none;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    border-left: 5px solid #4a7c59;
+}
+
+.appetizer ul li:first-child,
+.pasta ul li:first-child,
+.pizza ul li:first-child,
+.main-course ul li:first-child,
+.dessert ul li:first-child {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #2c5530;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #4a7c59;
+    padding-bottom: 0.5rem;
+}
+
+.menu-item {
+    font-size: 1.1rem;
+    color: #444;
+    padding: 0.5rem 0;
+    margin: 0.5rem 0;
+    padding-left: 1rem;
+    border-left: 2px solid #6b9975;
+    background-color: white;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.menu-item:hover {
+    background-color: #f0f7f0;
+    padding-left: 1.5rem;
+    transform: translateX(5px);
+}
+
+/* Contact Page Styles */
+.contact {
+    background-color: white;
+    border-radius: 10px;
+    padding: 3rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact:first-child {
+    font-size: 2.5rem;
+    color: #2c5530;
+    margin-bottom: 2rem;
+    font-weight: bold;
+    border-bottom: 3px solid #4a7c59;
+    padding-bottom: 1rem;
+}
+
+.address, .telephone, .mail {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border-left: 4px solid #4a7c59;
+}
+
+.address::before {
+    content: "📍 ";
+    margin-right: 0.5rem;
+}
+
+.telephone::before {
+    content: "📞 ";
+    margin-right: 0.5rem;
+}
+
+.mail::before {
+    content: "✉️ ";
+    margin-right: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+    }
+    
+    nav button {
+        width: 200px;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    .tagline {
+        font-size: 1.2rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+        padding: 1rem;
+    }
+    
+    #content {
+        padding: 0 1rem;
+    }
+    
+    .menu, .contact {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    nav button {
+        padding: 10px 20px;
+        font-size: 1rem;
+        width: 150px;
+    }
+    
+    .menu > div {
+        font-size: 2rem;
+    }
+}
